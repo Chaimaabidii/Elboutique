@@ -194,7 +194,5 @@ Potential next steps:
 - Move media storage to an object-storage provider.
 - Add CI checks for tests, code style, and frontend builds.
 
-## License
 
-This repository does not currently declare a license. Add one before distributing or reusing the code outside the project team.
 
