@@ -174,14 +174,6 @@ php artisan optimize:clear
 
 Current automated tests focus mainly on Laravel Breeze authentication and profile workflows. The next high-value additions are feature tests for cart totals, checkout, coupon rules, stock updates, and admin authorization.
 
-## Security and production notes
-
-- Do not commit .env files, credentials, or provider keys.
-- Use a unique APP_KEY and set APP_DEBUG=false in production.
-- Configure database, mail, cache, queue, and file storage through production environment variables.
-- Ensure storage/ and bootstrap/cache/ are writable by the web process.
-- Admin routes require an authenticated account with utype=ADMIN.
-
 ## Current scope and roadmap
 
 The project currently supports cash-on-delivery checkout and local product uploads. The sales estimate is intentionally a simple 10% uplift over recorded product sales; it is a reporting heuristic, not a predictive ML model.
@@ -193,6 +185,4 @@ Potential next steps:
 - Add inventory reservations and transactional stock handling.
 - Move media storage to an object-storage provider.
 - Add CI checks for tests, code style, and frontend builds.
-
-
 
