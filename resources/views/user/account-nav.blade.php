@@ -1,0 +1,10 @@
+<ul class="account-nav">
+    <li><a href="{{ route('user.index') }}" class="menu-link menu-link_us-s {{ request()->routeIs('user.index') ? 'menu-link_active' : '' }}"> Dashboard</a></li>
+    <li><a href="{{route('user.orders')}}" class="menu-link menu-link_us-s {{ request()->routeIs('user.orders') ? 'menu-link_active' : '' }}">Orders</a></li>
+    
+    <form method="POST" action="{{route('logout')}}" id="logout-form">
+        @csrf
+        <li><a href="{{route('logout')}}" class="menu-link menu-link_us-s" onclick="event.preventDefault();document.getElementById('logout-form').submit();">
+            Logout</a></li>
+    </form>
+  </ul>
